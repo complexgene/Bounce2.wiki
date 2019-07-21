@@ -7,7 +7,7 @@ Things that are NOT Done:
 
 Below images clarify a bit.
 1. Missing Bounce Look
-![Missing Bounce Look](https://imgur.com/VpCNpPo)
+https://imgur.com/VpCNpPo
 
 2. On clicking the button.
 https://imgur.com/RZUV49T
