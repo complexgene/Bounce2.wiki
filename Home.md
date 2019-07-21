@@ -10,4 +10,4 @@ Below images clarify a bit.
 ![Missing Bounce Look](https://imgur.com/VpCNpPo)
 
 2. On clicking the button.
-https://imgur.com/undefined
+https://imgur.com/RZUV49T
